@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:55:31.248Z",
+  "generatedAt": "2026-12-09T03:06:32.205Z",
   "sites": [
     {
       "id": "blog.zhilu.site",
@@ -36,7 +36,7 @@
           "cover": "https://assets.zhilu.cyou/cover6/buy-right.webp"
         }
       ],
-      "fetchedAt": "2026-12-08T05:55:31.248Z"
+      "fetchedAt": "2026-12-09T03:06:32.205Z"
     },
     {
       "id": "blog.liushen.fun",
@@ -108,7 +108,7 @@
           "date": "2026-02-22T12:31:00.000Z"
         }
       ],
-      "fetchedAt": "2026-12-08T05:55:31.248Z"
+      "fetchedAt": "2026-12-09T03:06:32.205Z"
     }
   ]
 }
